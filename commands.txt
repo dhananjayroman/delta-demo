@@ -1,0 +1,6 @@
+Basics Commands for git
+1)Clone-> clonning a repository on our local machine
+syntax-> git clone <--some link-->
+
+2)status-> display the state of the code
+syntax-> git status
